@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A monthly simulation of ministry project delivery, beneficiary validation and payment.">
+  <title>Project Delivery Simulator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">◉</span><span>Delivery Lab<small>PROJECT SIMULATOR</small></span></div>
+      <p class="nav-label">WORKSPACE</p>
+      <nav aria-label="Workspace" id="nav"></nav>
+      <div class="sidebar-bottom"><span class="avatar">PM</span><div>Project manager<small>Company oversight</small></div></div>
+    </aside>
+    <div class="main">
+      <header class="topbar"><span>Ministry Digital Services</span><span class="training"><span></span> Training simulation</span></header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="new-run">
+    <form id="run-form">
+      <h2>Start a scenario</h2>
+      <p>The current run will be saved in Past runs.</p>
+      <label for="scenario">Scenario</label>
+      <select id="scenario" name="scenario"></select>
+      <p id="scenario-detail" class="muted"></p>
+      <div class="toolbar"><button type="button" id="cancel-run" class="secondary">Cancel</button><button class="primary" type="submit">Start scenario</button></div>
+    </form>
+  </dialog>
+  <div id="feedback" class="toast" role="status"></div>
+</body>
+</html>
